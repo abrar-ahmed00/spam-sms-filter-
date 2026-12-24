@@ -1,6 +1,6 @@
 # Spam SMS Filter
 
-ISAD Lab Final Project by Abrar Ahmed
+AI Course Project by Abrar Ahmed
 
 ## Description
 A system that checks an SMS and classifies it as **Spam** or **Not Spam**. The user pastes an SMS into a simple window and gets the result with a confidence percentage.
